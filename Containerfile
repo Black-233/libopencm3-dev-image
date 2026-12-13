@@ -2,9 +2,7 @@
 # author: melon
 
 # image base
-FROM ubuntu:24.04
-
-ARG DEBIAN_FRONTEND=noninteractive
+FROM debian:trixie-slim
 
 # necessary and useful tools
 RUN apt-get update && \
