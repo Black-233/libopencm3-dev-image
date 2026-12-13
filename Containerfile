@@ -11,8 +11,7 @@ RUN apt-get update && \
     gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eabi \
     gdb-multiarch openocd ca-certificates \
     clangd clang-format \
-    ripgrep fd-find && \
-    ln -sf "$(which fdfind)" /usr/local/bin/fd && \
+    ripgrep && \
     apt-get clean && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /workspace
